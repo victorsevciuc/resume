@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Victor Sevciuc — Software Engineer</title>
+  <meta name="description" content="Victor Sevciuc — Software Engineer focused on Angular, full-stack development, and AI agents.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';
+    })();
+  </script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Back to top">VS<span>.</span></a>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+      <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="avatar reveal"><span aria-hidden="true">VS</span><img src="profile.jpg" alt="Victor Sevciuc" width="600" height="600" onerror="this.remove()"></div>
+        <p class="eyebrow reveal">Hi, I'm</p>
+        <h1 class="reveal">Victor Sevciuc</h1>
+        <p class="typed-line reveal">I build <span id="typed" class="typed"></span><span class="caret" aria-hidden="true"></span></p>
+        <p class="lead reveal">Software Engineer with 6+ years of experience. I design Angular platforms used by many teams, developer tooling that makes them faster, and AI agents that make software feel like a conversation.</p>
+        <div class="hero-cta reveal">
+          <a href="#contact" class="btn primary">Get in touch</a>
+          <a href="Victor-Sevciuc-CV.pdf" class="btn ghost" download>Download CV</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2 class="section-title reveal"><span>01</span> About me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a software engineer from Romania who enjoys the whole journey of a product: shaping the architecture, building the interface, shipping the release, and helping the people who use it.</p>
+          <p>Today I'm the frontend engineer and a technical driver in a platform team. I open the road for colleagues on new technologies, take part in technical decisions, and own releases, deployments, and support for the libraries I maintain.</p>
+          <p>Lately I'm most excited about <strong>AI agents</strong>: how to orchestrate them safely, stream their answers in real time, and turn them into tools people actually want to use.</p>
+        </div>
+        <div class="passions reveal">
+          <h3>When I'm not coding</h3>
+          <p class="hint">Tap a card to flip it.</p>
+          <div class="passion-grid">
+            <button class="passion" type="button">
+              <span class="face front"><span class="emoji" aria-hidden="true">✈️</span><span class="label">Travel</span></span>
+              <span class="face back">New cities, new food, new people. I plan trips like I plan releases.</span>
+            </button>
+            <button class="passion" type="button">
+              <span class="face front"><span class="emoji" aria-hidden="true">⚽</span><span class="label">Football</span></span>
+              <span class="face back">Team sport, team player. On the pitch and in the codebase.</span>
+            </button>
+            <button class="passion" type="button">
+              <span class="face front"><span class="emoji" aria-hidden="true">🍳</span><span class="label">Cooking</span></span>
+              <span class="face back">I love to cook, and I'm very good at it.</span>
+            </button>
+            <button class="passion" type="button">
+              <span class="face front"><span class="emoji" aria-hidden="true">🧩</span><span class="label">Puzzles</span></span>
+              <span class="face back">Give me a hard problem and some quiet. Debugging is just a puzzle with logs.</span>
+            </button>
+            <button class="passion" type="button">
+              <span class="face front"><span class="emoji" aria-hidden="true">🐠</span><span class="label">Aquarium</span></span>
+              <span class="face back">A small ecosystem to care for. Patience, balance, and a lot of observation.</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2 class="section-title reveal"><span>02</span> Skills</h2>
+      <div class="chips reveal" role="tablist" aria-label="Filter skills">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="chip" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+        <button class="chip" data-filter="ai" role="tab" aria-selected="false">AI &amp; Backend</button>
+        <button class="chip" data-filter="tooling" role="tab" aria-selected="false">Architecture &amp; Tooling</button>
+        <button class="chip" data-filter="devops" role="tab" aria-selected="false">DevOps</button>
+        <button class="chip" data-filter="testing" role="tab" aria-selected="false">Testing</button>
+      </div>
+      <ul class="skills reveal" id="skills-list"></ul>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <h2 class="section-title reveal"><span>03</span> Experience</h2>
+      <ol class="timeline">
+        <li class="job reveal">
+          <button class="job-head" aria-expanded="true">
+            <span class="job-date">2024 — Present</span>
+            <span class="job-title">Software Engineer · BMW Techworks Romania</span>
+            <span class="job-sub">Platform team · Angular, Nx, AI agents</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </button>
+          <div class="job-body">
+            <h4>AI Agent Orchestration Platform</h4>
+            <ul>
+              <li>Designed and built end to end a chat-based AI orchestration platform: a Java 21 / Quarkus backend and an Angular chat widget delivered as a web component.</li>
+              <li>Defined the architecture and roadmap: a supervisor agent routing prompts to specialised agents and MCP servers, stateless and multi-pod, with strict per-user isolation.</li>
+              <li>Delivered real-time LLM answers streamed over SSE, token-based auth, and conversation memory.</li>
+              <li>OpenAPI contract with generated TypeScript types, plus observability with OpenTelemetry and Prometheus.</li>
+            </ul>
+            <h4>Frontend Platform &amp; Developer Tooling</h4>
+            <ul>
+              <li>Own a shared Angular component library used by 10+ teams, including business-critical components for production operations.</li>
+              <li>Built a lazy-loaded hierarchy navigator and an ag-grid wrapper with saved views, pivot mode, quick filters, and URL-shared state.</li>
+              <li>Led major upgrades up to Angular 22, Nx 23, and ag-grid 36, shipped with migration guides.</li>
+              <li>Built custom Nx generators for scaffolding, devcontainers, code quality, and releases.</li>
+              <li>Own releases, deployments (Helm, GitOps), Storybook docs, and support for consumer teams.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job reveal">
+          <button class="job-head" aria-expanded="false">
+            <span class="job-date">2022 — 2024</span>
+            <span class="job-title">Full Stack Developer · 3Pillar Global</span>
+            <span class="job-sub">Financial services · Angular, Java, QA automation</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </button>
+          <div class="job-body">
+            <ul>
+              <li>Started in QA and moved into a full-stack engineering role on banking and account-management applications.</li>
+              <li>Built frontend features with Angular and TypeScript, and backend services with Java and Spring Boot.</li>
+              <li>Created automated test suites with Protractor and Groovy, improving reliability through early defect detection.</li>
+              <li>Took part in CI/CD with Jenkins and Ansible.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job reveal">
+          <button class="job-head" aria-expanded="false">
+            <span class="job-date">2020 — 2021</span>
+            <span class="job-title">Full Stack Developer · Digital Intelligence Partners</span>
+            <span class="job-sub">Leasing, collections, HR · Angular, Java, Nx</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </button>
+          <div class="job-body">
+            <ul>
+              <li>Migrated and consolidated 5 Angular applications into a single Nx monorepo.</li>
+              <li>Established shared libraries and reusable components to cut duplication across apps.</li>
+              <li>Built frontend and backend features with Angular, TypeScript, Java, and Spring Boot.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job reveal">
+          <div class="job-head static">
+            <span class="job-date">2023</span>
+            <span class="job-title">Bachelor of Computer Science · University of Bucharest</span>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Highlights -->
+    <section id="highlights" class="section">
+      <h2 class="section-title reveal"><span>04</span> Highlights</h2>
+      <div class="stats">
+        <div class="stat reveal"><span class="num" data-target="6">0</span><span class="plus">+</span><p>years building enterprise software</p></div>
+        <div class="stat reveal"><span class="num" data-target="10">0</span><span class="plus">+</span><p>teams using libraries I maintain</p></div>
+        <div class="stat reveal"><span class="num" data-target="5">0</span><p>apps merged into one Nx monorepo</p></div>
+        <div class="stat reveal"><span class="num" data-target="22">0</span><p>Angular version I upgraded to</p></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <h2 class="section-title reveal"><span>05</span> Contact</h2>
+      <div class="contact-card reveal">
+        <p class="big">Let's build something together.</p>
+        <p>Open to conversations about Angular, frontend platforms, and AI agents.</p>
+        <div class="contact-actions">
+          <button class="btn primary" id="copy-email" data-email="victor.sevciuc99@gmail.com">
+            <span class="copy-label">Copy email</span>
+          </button>
+          <a class="btn ghost" href="mailto:victor.sevciuc99@gmail.com">Send an email</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/victor-sevciuc" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Victor Sevciuc</p>
+    <a href="#top" class="to-top" aria-label="Back to top">↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
